@@ -1,0 +1,767 @@
+{
+  "_readme": "Real government schemes (central and Karnataka). Each rule was read from the official document in source_url by an AI assistant (student schemes on 2026-12-12, others on 2026-12-14). All are verified:false until a person re-reads each source and confirms every field; then set verified:true. Unverified records load in dev mode with an UNVERIFIED badge and are blocked in production mode. Rules the schema cannot express are in 'notes' and are shown to the user.",
+  "schemes": [
+    {
+      "id": "pm-usp-csss",
+      "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 450000,
+      "income_limit_inclusive": true,
+      "course_levels": [
+        "UG",
+        "PG"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "benefit_summary": "Rs 12,000 per year for the first three years of graduation; Rs 20,000 per year at postgraduation (and in year 4 of B.Tech/B.E. and years 4-5 of 5-year integrated courses). Paid by DBT.",
+      "documents_required": [
+        "Income certificate (fresh applicants only)",
+        "Class XII and other educational certificates (verified through DigiLocker)",
+        "Caste certificate, if applicable (verified through DigiLocker)",
+        "Savings bank account in the student's name (for DBT)"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_06022024.pdf",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "Must be above the 80th percentile of successful candidates in your stream from your Class XII board (LokSathi cannot check this). Regular degree courses only: diploma, correspondence and distance courses are excluded. Not available if you receive any other scholarship or fee waiver/reimbursement, including state schemes. Guidelines wording: income 'upto Rs. 4.5 lakh per annum' (the FAQ says 'less than', so confirm if your income is exactly Rs 4.5 lakh)."
+    },
+    {
+      "id": "pms-sc",
+      "name": "Post Matric Scholarship for Scheduled Caste Students (PMS-SC)",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "SC"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 250000,
+      "income_limit_inclusive": true,
+      "course_levels": [
+        "School",
+        "Diploma",
+        "UG",
+        "PG"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "benefit_summary": "Compulsory non-refundable fees (including tuition) plus a yearly academic allowance that depends on the course group; 10% extra allowance for students with disabilities; a Freeship Card allows admission without paying fees upfront.",
+      "documents_required": [
+        "Passport-size photograph",
+        "Copies of certificates for all examinations passed",
+        "Caste certificate signed by an authorised officer",
+        "Valid income certificate in the format your state prescribes",
+        "Aadhaar"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "'School' here means Classes XI-XII only (after passing Class X). Guidelines wording: parents'/guardians' income 'does not exceed Rs. 2,50,000' in the last financial year. The source guidelines cover 2020-21 to 2025-26; the Ministry has proposed raising the limit to Rs 4.5 lakh, which was awaiting Cabinet approval as of late 2026, so check the current limit. Many states run this through their own scholarship portal instead of the National Scholarship Portal. Seats filled through management/NRI/spot admission without merit are not eligible. PhD coverage is not clear in the source, so check the guidelines."
+    },
+    {
+      "id": "pms-st",
+      "name": "Post Matric Scholarship for Scheduled Tribe Students",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "ST"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 250000,
+      "income_limit_inclusive": true,
+      "course_levels": [
+        "School",
+        "Diploma",
+        "UG",
+        "PG",
+        "PhD"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "benefit_summary": "Compulsory fees, a monthly maintenance allowance that depends on the course group, a yearly book allowance, study-tour and thesis-printing charges, and extra allowances for students with disabilities.",
+      "documents_required": [
+        "The source guideline does not list documents; check the National Scholarship Portal or your state's scholarship portal"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/EDUPostMatricScholarshipPMSforSTstudents.pdf",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "'School' here means Classes XI-XII only. Guidelines wording: parents'/guardians' income 'does not exceed Rs. 2.50 lakh per annum'. Distance and correspondence courses are covered. Students admitted to the Ministry's notified Top Class institutions get a different scholarship instead. Not available together with another scholarship or stipend. The Ministry has proposed raising the limit to Rs 4.5 lakh, so check the current limit."
+    },
+    {
+      "id": "pm-yasasvi-pms-obc",
+      "name": "PM-YASASVI Post-Matric Scholarship for OBC, EBC and DNT Students",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "OBC"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 250000,
+      "income_limit_inclusive": true,
+      "course_levels": [
+        "School",
+        "Diploma",
+        "UG",
+        "PG",
+        "PhD"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "benefit_summary": "Yearly academic allowance plus tuition support depending on course group (from Rs 5,000 up to Rs 20,000 a year); a Freeship Card allows admission without paying fees upfront.",
+      "documents_required": [
+        "Passport-size photograph",
+        "Copies of certificates for all examinations passed",
+        "Caste certificate signed by an authorised officer",
+        "Valid income certificate in the format your state prescribes",
+        "Aadhaar"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in//public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "Also open to EBC and DNT students (LokSathi only checks the OBC category). 'School' here means Classes XI-XII after passing Class X. Guidelines wording: income 'does not exceed Rs. 2.50 lakh per annum'. Only two sons of the same parents can receive it (no limit for daughters). Awarded by the state/UT where you are permanently settled. Not available together with another scholarship or stipend."
+    },
+    {
+      "id": "pms-swd",
+      "name": "Post Matric Scholarship for Students with Disabilities",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 250000,
+      "income_limit_inclusive": true,
+      "course_levels": [
+        "School",
+        "Diploma",
+        "UG",
+        "PG"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": true,
+      "benefit_summary": "Tuition/admission fee up to Rs 1.4 lakh, other fees up to Rs 10,000, disability allowance Rs 2,000-4,000 a year, book allowance Rs 1,500 a year, and monthly support of Rs 1,200 (hostellers) or Rs 650 (day scholars) for 12 months.",
+      "documents_required": [
+        "UDID card",
+        "Aadhaar card"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://depwd.gov.in/en/scholarship-post-matric/",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "Requires a benchmark disability of 40% or more (LokSathi only checks whether you have a disability). 'School' here means Classes XI-XII. Page wording: 'Family income up to Rs. 2.5 lakh per year'. Not available if you receive another scholarship or stipend."
+    },
+    {
+      "id": "aicte-pragati-degree",
+      "name": "AICTE Pragati Scholarship Scheme for Girl Students (Technical Degree)",
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Female",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 800000,
+      "income_limit_inclusive": false,
+      "course_levels": [
+        "UG"
+      ],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "benefit_summary": "Rs 50,000 per year as a lump sum for fees, computer, books, equipment and software; up to 4 years (3 years for lateral entry).",
+      "documents_required": [
+        "Class 10 certificate and marksheet",
+        "Class 12 certificate and marksheet (or diploma certificate for lateral entry)",
+        "Category certificate, if applicable",
+        "Study/bonafide certificate from the institute",
+        "Annual family income certificate from a competent authority",
+        "Parent declaration",
+        "Aadhaar and an Aadhaar-seeded bank account in the student's name"
+      ],
+      "application_deadline": "Check portal",
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_F.pdf",
+      "last_verified": "2026-12-12",
+      "verified": false,
+      "notes": "Only for girls admitted to the FIRST year of an AICTE-approved technical degree course, or the second year through lateral entry (LokSathi cannot check your year or institution). Maximum two girls per family. Wording: family income 'less than Rs. 8 Lakh per annum'. Not available if you receive any other central, state or AICTE scholarship. Selection is on merit, with a fixed number of scholarships."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "occupations_eligible": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true,
+        "is_income_tax_payer": false
+      },
+      "benefit_summary": "Rs 6,000 per year per farmer family, paid in three equal instalments of Rs 2,000 directly to the bank account.",
+      "documents_required": [
+        "Aadhaar number",
+        "Bank account number and IFSC",
+        "Land records in your name (verified by the state)",
+        "Mobile number (advised)"
+      ],
+      "application_url": "https://pmkisan.gov.in/",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021112361.pdf",
+      "notes": "For landholding farmer families (husband, wife, minor children) with cultivable land in their names in state land records. No limit on land size. Tenant farmers are not eligible. Excluded: institutional landholders; families with a current/former constitutional post holder, minister, MP, MLA, mayor or district panchayat chairperson; serving/retired government or PSU employees (except multi-tasking staff/Class IV/Group D); pensioners getting Rs 10,000 or more a month; anyone who paid income tax in the last assessment year; practising doctors, engineers, lawyers, chartered accountants and architects. e-KYC is mandatory."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 18,
+      "max_age": 40,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pm-kmy",
+      "name": "PM Kisan Maandhan Yojana (pension for small and marginal farmers)",
+      "occupations_eligible": [
+        "Farmer"
+      ],
+      "requires": {
+        "owns_farmland": true,
+        "landholding_up_to_2_hectares": true
+      },
+      "benefit_summary": "Minimum assured pension of Rs 3,000 per month from age 60. Voluntary and contributory: the farmer pays a monthly amount depending on entry age and the Government contributes an equal amount.",
+      "documents_required": [
+        "Aadhaar card",
+        "Savings bank account / PM-KISAN account details",
+        "Land records"
+      ],
+      "application_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2085181",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2085181",
+      "notes": "For land-holding small and marginal farmers (cultivable land up to 2 hectares) aged 18-40 at enrolment. Farmers already covered by statutory social security schemes such as NPS are excluded, and other exclusion criteria apply. Enrolment is usually through a Common Service Centre (CSC)."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 16,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "e-shram",
+      "name": "e-Shram Registration for Unorganised Workers",
+      "occupations_eligible": [
+        "Unorganised worker",
+        "Farmer",
+        "Self-employed"
+      ],
+      "requires": {
+        "is_income_tax_payer": false,
+        "is_epfo_esic_nps_member": false
+      },
+      "benefit_summary": "Free registration and an e-Shram card (Universal Account Number) that links unorganised workers to social security and welfare schemes; through the portal workers can also enrol for the PM-SYM pension.",
+      "documents_required": [
+        "Aadhaar number",
+        "Mobile number linked with Aadhaar",
+        "Savings bank account number with IFSC"
+      ],
+      "application_url": "https://eshram.gov.in/",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9692_20260825_14270901.pdf",
+      "notes": "For workers in the unorganised sector (home-based, self-employed or wage workers, including agricultural, gig and platform workers). Must not be an income tax payer or a member of EPFO or ESIC (older notices also list government-funded NPS and an upper age of 59; the August 2026 PIB backgrounder says 16 years and above). No registration fee."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 18,
+      "max_age": 40,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pm-sym",
+      "name": "PM Shram Yogi Maandhan (PM-SYM) pension for unorganised workers",
+      "occupations_eligible": [
+        "Unorganised worker",
+        "Self-employed"
+      ],
+      "requires": {
+        "is_income_tax_payer": false,
+        "is_epfo_esic_nps_member": false
+      },
+      "benefit_summary": "Minimum assured pension of Rs 3,000 per month after age 60. Voluntary and contributory, with the Government matching the worker's contribution.",
+      "documents_required": [
+        "Aadhaar card",
+        "Savings bank account or Jan Dhan account (with IFSC)",
+        "Mobile number"
+      ],
+      "application_url": "https://labour.gov.in/enrolment-process",
+      "source_url": "https://labour.gov.in/sites/default/files/pib2108082.pdf",
+      "notes": "Your OWN monthly income must be Rs 15,000 or less (LokSathi only knows family income, so check this yourself). For unorganised workers such as street vendors, rag pickers, domestic, construction, agricultural, beedi, handloom and leather workers. Not for members of EPF/NPS/ESIC or income tax payers. Enrol at a Common Service Centre (CSC)."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 18,
+      "max_age": 40,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "apy",
+      "name": "Atal Pension Yojana (APY)",
+      "requires": {
+        "has_bank_account": true,
+        "is_income_tax_payer": false
+      },
+      "benefit_summary": "Guaranteed monthly pension of Rs 1,000 to Rs 5,000 from age 60, depending on the contribution chosen.",
+      "documents_required": [
+        "Savings bank or post office account",
+        "Aadhaar (for KYC)",
+        "Mobile number"
+      ],
+      "application_url": "https://myscheme.gov.in/schemes/apy",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2127981",
+      "notes": "Open to bank/post office account holders aged 18-40. From 1 October 2022, anyone who is or has been an income tax payer cannot join. Join through your bank or post office."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 18,
+      "max_age": 50,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pmjjby",
+      "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) life insurance",
+      "requires": {
+        "has_bank_account": true
+      },
+      "benefit_summary": "Life cover of Rs 2 lakh for death due to any cause, for an annual premium of Rs 436 auto-debited from your account.",
+      "documents_required": [
+        "Savings bank or post office account",
+        "Aadhaar (primary KYC)",
+        "Consent for auto-debit"
+      ],
+      "application_url": "https://financialservices.gov.in/pmjjby",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551501.pdf",
+      "notes": "Join between ages 18 and 50; cover can continue up to age 55 if renewed every year. Cover period is 1 June to 31 May. No medical examination. Enrol at your bank, post office or online."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 18,
+      "max_age": 70,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pmsby",
+      "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY) accident insurance",
+      "requires": {
+        "has_bank_account": true
+      },
+      "benefit_summary": "Accidental death and disability cover of up to Rs 2 lakh for a small annual premium auto-debited from your account.",
+      "documents_required": [
+        "Savings bank or post office account",
+        "Aadhaar (primary KYC)",
+        "Consent for auto-debit"
+      ],
+      "application_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2127981",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2127981",
+      "notes": "For bank/post office account holders aged 18-70 who consent to auto-debit. Ask your bank for the current premium. Enrol at your bank or post office."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Female",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pmmvy",
+      "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY) maternity benefit",
+      "requires": {
+        "is_pregnant_or_lactating": true
+      },
+      "benefit_summary": "Cash maternity benefit paid directly to the mother's bank account in instalments, for the first child (and for a second child if it is a girl), as per the scheme guidelines.",
+      "documents_required": [
+        "Mother and Child Protection (MCP) card",
+        "Proof of eligibility (for example BPL/ration card, income certificate, e-Shram card, MGNREGA job card)",
+        "Aadhaar",
+        "Bank account details"
+      ],
+      "application_url": "https://pmmvy.wcd.gov.in/",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025825619601.pdf",
+      "notes": "For pregnant women and lactating mothers from socially and economically disadvantaged groups. Any ONE of these is enough, for example: net family income below Rs 8 lakh a year, SC/ST, disability of 40% or more, BPL/NFSA ration card, Ayushman Bharat card, e-Shram card, PM-KISAN beneficiary or MGNREGA job card (see myscheme.gov.in/schemes/pmmvy). Apply through your Anganwadi/ASHA worker or the PMMVY portal."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ssy",
+      "name": "Sukanya Samriddhi Account (savings for a girl child)",
+      "requires": {
+        "has_daughter_under_10": true
+      },
+      "benefit_summary": "A small-savings account in the girl's name with a government-notified interest rate (reviewed every quarter) and tax benefits; deposits for 15 years, matures after 21 years.",
+      "documents_required": [
+        "Birth certificate of the girl child",
+        "Identity and address proof of the parent/guardian",
+        "Account opening form"
+      ],
+      "application_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026121762801.pdf",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026121762801.pdf",
+      "notes": "Opened by a parent or legal guardian any time from the girl's birth until she turns 10. Only one account per girl, and a family can open accounts for at most two girls (exceptions for twins/triplets). Open at a post office or an authorised bank."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Female",
+      "min_age": 18,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pmuy",
+      "name": "Pradhan Mantri Ujjwala Yojana (PMUY) free LPG connection",
+      "requires": {
+        "household_has_lpg": false
+      },
+      "benefit_summary": "Deposit-free LPG connection in the name of an adult woman of a poor household, with no installation charges.",
+      "documents_required": [
+        "KYC form",
+        "Aadhaar of the applicant and adult family members",
+        "Ration card or family composition document (self-declaration for migrants)",
+        "Bank account details",
+        "Deprivation declaration (for poor households)"
+      ],
+      "application_url": "https://pmuy.gov.in/ujjwala2.html",
+      "source_url": "https://www.pmuy.gov.in/index.html",
+      "notes": "For an adult woman from a poor household: for example SC/ST households, PMAY-Gramin, Most Backward Classes, Antyodaya (AAY), tea garden tribes, forest dwellers, island residents, SECC households, or any poor household that submits the 14-point deprivation declaration (which excludes, for example, households with a member earning more than Rs 10,000 a month). No LPG connection may already exist in the household."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 70,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ab-pmjay-vay-vandana",
+      "name": "Ayushman Vay Vandana (Ayushman Bharat PM-JAY for senior citizens 70+)",
+      "benefit_summary": "Free hospital treatment cover of up to Rs 5 lakh per year (per family, for members aged 70+) at empanelled hospitals, irrespective of income.",
+      "documents_required": [
+        "Aadhaar (age is taken from Aadhaar; e-KYC is mandatory)"
+      ],
+      "application_url": "https://mohfw.gov.in/press-info/7914",
+      "source_url": "https://rsdebate.nic.in/bitstream/123456789/758871/1/PQ_267_11022025_U903_p367_p370.pdf",
+      "notes": "The only eligibility condition is being 70 or older as per Aadhaar; no income limit. Register at an empanelled hospital or through the Ayushman app; helpline 14555. As per a 2025 Parliament answer, it is rolled out in all AB-PMJAY states/UTs except West Bengal."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": 900000,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "pmay-u-2",
+      "name": "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U 2.0)",
+      "income_limit_inclusive": true,
+      "requires": {
+        "lives_in_urban_area": true,
+        "owns_pucca_house": false
+      },
+      "benefit_summary": "Help to construct, buy or rent a pucca house in urban areas: up to Rs 2.5 lakh assistance for EWS families (construction/affordable housing) and an interest subsidy on home loans for EWS/LIG/MIG families.",
+      "documents_required": [
+        "Aadhaar of family members",
+        "Proof of income (or self-declaration as per guidelines)",
+        "Undertaking of not owning a pucca house anywhere in India"
+      ],
+      "application_url": "https://pmaymis.gov.in/PMAYMIS2_2024/PmayDefault.aspx",
+      "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+      "notes": "For EWS (income up to Rs 3 lakh), LIG (Rs 3-6 lakh) and MIG (Rs 6-9 lakh) families living in urban areas with no pucca house in the name of any family member anywhere in India. Which benefit you get depends on your income group: the construction help is for EWS only. States may redefine the EWS income limit."
+    },
+    {
+      "provider": "Central",
+      "state": "All-India",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": 60,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ignoaps",
+      "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "requires": {
+        "has_bpl_card": true
+      },
+      "benefit_summary": "Central monthly pension of Rs 200 (age 60-79) and Rs 500 (age 80 and above); many states add their own top-up.",
+      "documents_required": [
+        "Age proof",
+        "BPL card / BPL list proof",
+        "Aadhaar",
+        "Bank or post office account details"
+      ],
+      "application_url": "https://www.myscheme.gov.in/schemes/nsap-ignoaps",
+      "source_url": "https://www.myscheme.gov.in/schemes/nsap-ignoaps",
+      "notes": "For persons aged 60 or above living Below the Poverty Line. Apply through your gram panchayat / local body or state social welfare department; the total amount you receive depends on your state's top-up."
+    },
+    {
+      "provider": "Karnataka",
+      "state": "Karnataka",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Female",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ka-gruha-lakshmi",
+      "name": "Gruha Lakshmi (Karnataka)",
+      "requires": {
+        "is_woman_head_of_household": true,
+        "is_income_tax_payer": false
+      },
+      "benefit_summary": "Rs 2,000 per month to the woman head of the family.",
+      "documents_required": [
+        "Residence proof",
+        "Antyodaya, BPL or APL ration card with the woman as head of family",
+        "Aadhaar of the woman and her husband",
+        "Caste certificate (if applicable)",
+        "Income certificate",
+        "Mobile number",
+        "Bank account details"
+      ],
+      "application_url": "https://sevasindhugs.karnataka.gov.in/",
+      "source_url": "https://kslsa.kar.nic.in/pdfs/KWS.pdf",
+      "notes": "Permanent residents of Karnataka; the woman must be head of the family on an Antyodaya, BPL or APL ration card. Excluded if the woman or her husband pays income tax, or the head of the family files GST returns. Only one woman per family. In 2026 the state announced re-verification of beneficiaries, so check your status on the Seva Sindhu guarantee portal. The KSLSA handbook describes the 2023 launch rules."
+    },
+    {
+      "provider": "Karnataka",
+      "state": "Karnataka",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Female",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ka-shakti",
+      "name": "Shakti free bus travel for women (Karnataka)",
+      "benefit_summary": "Free travel for women on Government of Karnataka (KSRTC, BMTC, NWKRTC, KKRTC) non-premium buses within the state, using a Shakti smart card.",
+      "documents_required": [
+        "Aadhaar card, voter ID or any photo identity card (until the smart card is issued)"
+      ],
+      "application_url": "https://sevasindhu.karnataka.gov.in/Sevasindhu/English",
+      "source_url": "https://kslsa.kar.nic.in/pdfs/KWS.pdf",
+      "notes": "For women who are permanent residents of Karnataka, including girls aged 6-12; transgender persons are also covered per the government order. Only within Karnataka's borders and on government buses (premium/luxury and inter-state services excluded). Apply for the smart card on Seva Sindhu; helpline 1902."
+    },
+    {
+      "provider": "Karnataka",
+      "state": "Karnataka",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ka-anna-bhagya",
+      "name": "Anna Bhagya (Karnataka)",
+      "requires": {
+        "has_bpl_card": true
+      },
+      "benefit_summary": "Extra food-grain support for BPL and Antyodaya card holders on top of the regular ration (the form, rice or cash in lieu, has changed over time; check the current entitlement at your ration shop).",
+      "documents_required": [
+        "Residence proof",
+        "Aadhaar card",
+        "BPL or Antyodaya Anna card",
+        "Mobile number"
+      ],
+      "application_url": "https://ahara.kar.nic.in/status3/status_of_dbt_new.aspx",
+      "source_url": "https://kslsa.kar.nic.in/pdfs/KWS.pdf",
+      "notes": "Permanent residents of Karnataka holding a BPL or Antyodaya Anna card. No separate application: eligible card holders are covered automatically through their ration shop."
+    },
+    {
+      "provider": "Karnataka",
+      "state": "Karnataka",
+      "category_eligible": [
+        "Any"
+      ],
+      "gender": "Any",
+      "min_age": null,
+      "max_age": null,
+      "max_family_income_per_year": null,
+      "course_levels": [],
+      "min_previous_marks_percent": null,
+      "disability_required": false,
+      "application_deadline": "Rolling",
+      "last_verified": "2026-12-14",
+      "verified": false,
+      "id": "ka-yuva-nidhi",
+      "name": "Yuva Nidhi unemployment allowance (Karnataka)",
+      "occupations_eligible": [
+        "Unemployed"
+      ],
+      "requires": {
+        "recent_graduate_or_diploma": true
+      },
+      "benefit_summary": "Rs 3,000 per month for unemployed graduates and Rs 1,500 per month for unemployed diploma holders, for up to 2 years or until you get a job.",
+      "documents_required": [
+        "Degree or diploma certificate / marks card",
+        "Domicile proof (Karnataka)",
+        "Aadhaar",
+        "Bank account linked to Aadhaar",
+        "Self-declaration of being unemployed"
+      ],
+      "application_url": "https://sevasindhu.karnataka.gov.in/Sevasindhu/English",
+      "source_url": "https://kaushalya.karnataka.gov.in/21/yuvanidhi-scheme/en",
+      "notes": "For Karnataka-domicile graduates and diploma holders who are still unemployed 180 days after passing. The source page names the 2023 passing year; later passing years have since been added, so confirm your passing year on Seva Sindhu. Not for those employed in government, aided, or private jobs, those self-employed, or those pursuing higher studies. Must declare unemployment every month."
+    }
+  ]
+}

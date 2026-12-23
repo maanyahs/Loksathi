@@ -1,0 +1,8 @@
+# Official portals shown to the user when no scheme matches.
+# Format: one per line ->  Label | https://url
+# Each URL must pass the same domain allowlist as scheme data
+# (config/allowed_domains.txt); lines that fail are ignored.
+#
+# Left empty on purpose: add the portals yourself after opening them and
+# confirming they are the official sites. Example format (commented out):
+# National Scholarship Portal | https://<copy the exact URL from the official site>

@@ -1,0 +1,14 @@
+# Calm, readable light theme. Change colours here, not in app.py.
+[theme]
+base = "light"
+primaryColor = "#2E6B5E"              # muted green: buttons, focus, links
+backgroundColor = "#FBFAF7"           # warm off-white page
+secondaryBackgroundColor = "#F1F0EB"  # sidebar, inputs, cards
+textColor = "#1E2A32"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"               # hides developer menu items such as "Deploy"
+
+[browser]
+gatherUsageStats = false

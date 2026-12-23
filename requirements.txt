@@ -1,0 +1,9 @@
+# Core logic (src/, scripts/, evaluation/) uses only the Python standard library.
+streamlit>=1.44            # chat UI + st.audio_input (microphone)
+requests>=2.31             # Sarvam speech-to-text calls (also installed with Streamlit)
+SpeechRecognition>=3.10    # free voice fallback (Google Web Speech) when no SARVAM_API_KEY
+audioop-lts; python_version >= "3.13"     # SpeechRecognition needs these on Python 3.13+
+standard-aifc; python_version >= "3.13"
+anthropic>=0.40            # optional: LLM understanding / rephrasing
+gTTS>=2.5                  # optional: spoken summary in Hindi/Kannada/Telugu/Tamil
+pytest>=8.0                # tests

@@ -1,0 +1,8 @@
+# Official government domains that scheme URLs may point to.
+# One domain per line. A URL passes if its host IS this domain or ENDS WITH
+# "." + this domain. So "gov.in" allows "scholarships.gov.in" but NOT
+# "gov.in.example.com" or "fakegov.in".
+#
+# Only add a domain here after confirming it is an official government domain.
+gov.in
+nic.in
